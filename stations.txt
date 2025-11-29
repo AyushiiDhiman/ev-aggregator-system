@@ -1,0 +1,15 @@
+1 Dehradun_Station1 Rajpur_Road 10 20
+2 Dehradun_Station2 ISBT 12 18
+3 Dehradun_Station3 Prem_Nagar 15 22
+4 Dehradun_Station4 Graphic_Era 10 20
+5 Dehradun_Station5 Clock_Tower 10 25
+6 Dehradun_Station6 Patel_Nagar 14 18
+7 Dehradun_Station7 Clement_Town 15 24
+8 Dehradun_Station8 Sahastradhara 8 22
+9 Dehradun_Station9 Mussoorie_Road 10 20
+10 Dehradun_Station10 Kargi_Chowk 12 20
+
+
+21 d.dun hostel 10 20
+45 dehradun_station11 paltan bazar 5 100
+34 mathura laxmi_nagar 10 100
